@@ -1,0 +1,147 @@
+{
+  "hardware": "MetaX C500",
+  "runtime": "MACA 3.1.0.14",
+  "vllm": "0.10.0+maca3.1.0.14torch2.6",
+  "dtype": "bfloat16",
+  "model": "qwen3-0.6b-rsi",
+  "scheduler_pid": 1975512,
+  "dry_run": {
+    "revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b",
+    "applied_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
+    "changed": true,
+    "dry_run": true
+  },
+  "rejected_policy": "policy update failed: priority(999) returned a value other than int",
+  "fcfs": {
+    "order": [
+      0,
+      1
+    ],
+    "tokens": {
+      "0": [
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386"
+      ],
+      "1": [
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44"
+      ]
+    },
+    "applied": {
+      "revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
+      "pid": 1975512,
+      "max_model_len": 1024,
+      "desired_revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b"
+    }
+  },
+  "short_prompt_first": {
+    "order": [
+      1,
+      0
+    ],
+    "tokens": {
+      "1": [
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44"
+      ],
+      "0": [
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386"
+      ]
+    },
+    "applied": {
+      "revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b",
+      "pid": 1975512,
+      "max_model_len": 1024,
+      "desired_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730"
+    }
+  },
+  "rollback": {
+    "order": [
+      0,
+      1
+    ],
+    "tokens": {
+      "0": [
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386",
+        "token_id:386"
+      ],
+      "1": [
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44",
+        "token_id:2668",
+        "token_id:44"
+      ]
+    },
+    "applied": {
+      "revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
+      "pid": 1975512,
+      "max_model_len": 1024,
+      "desired_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730"
+    }
+  },
+  "same_greedy_tokens": true,
+  "prefix_cache_hits": [
+    0,
+    160,
+    160
+  ]
+}
