@@ -1,10 +1,13 @@
 {
-  "hardware": "MetaX C500",
-  "runtime": "MACA 3.1.0.14",
-  "vllm": "0.10.0+maca3.1.0.14torch2.6",
-  "dtype": "bfloat16",
-  "model": "qwen3-0.6b-rsi",
-  "scheduler_pid": 1975512,
+  "versions": {
+    "vllm": "0.33.0+cpu",
+    "torch": "2.14.0+cpu",
+    "triton": "3.8.0+cpu",
+    "transformers": "5.20.2"
+  },
+  "checkpoint": "Qwen/Qwen3-0.6B",
+  "model": "qwen3-06b-rsinfer033",
+  "scheduler_pid": 95786,
   "dry_run": {
     "revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b",
     "applied_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
@@ -49,7 +52,7 @@
     },
     "applied": {
       "revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
-      "pid": 1975512,
+      "pid": 95786,
       "max_model_len": 1024,
       "desired_revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b"
     }
@@ -91,7 +94,7 @@
     },
     "applied": {
       "revision": "a75eb0ff73ecf93fa7c9b0e37bcde95f5d2494632a0a00a805f7f2693a151b3b",
-      "pid": 1975512,
+      "pid": 95786,
       "max_model_len": 1024,
       "desired_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730"
     }
@@ -133,7 +136,7 @@
     },
     "applied": {
       "revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730",
-      "pid": 1975512,
+      "pid": 95786,
       "max_model_len": 1024,
       "desired_revision": "7837d17a3c988f5ccbd97273c8f06be8f4163438dfbbd64da7a161b8fb85a730"
     }
@@ -141,7 +144,7 @@
   "same_greedy_tokens": true,
   "prefix_cache_hits": [
     0,
-    160,
-    160
+    128,
+    128
   ]
 }

@@ -1,6 +1,7 @@
 """Apply a versioned admission policy through vLLM's V1 scheduler hook."""
 
 import os
+from importlib.metadata import version
 
 from vllm.logger import init_logger
 from vllm.v1.core.sched.scheduler import Scheduler
@@ -14,6 +15,9 @@ logger = init_logger("vllm.rsinfer_policy")
 
 class ReloadableScheduler(Scheduler):
     def __init__(self, *args, **kwargs) -> None:
+        installed_version = version("vllm")
+        if installed_version.partition("+")[0] != "0.33.0":
+            raise RuntimeError(f"ReloadableScheduler requires vLLM 0.33.0, found {installed_version}")
         super().__init__(*args, **kwargs)
         if self.scheduler_config.policy != "priority":
             raise ValueError("ReloadableScheduler requires --scheduling-policy priority")

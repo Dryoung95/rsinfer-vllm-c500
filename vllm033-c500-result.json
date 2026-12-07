@@ -1,0 +1,55 @@
+{
+  "checkpoint": "/mnt/moark-models/Qwen3-8B",
+  "versions": {
+    "vllm": "0.33.0+empty",
+    "vllm-metax": "0.33.0+g9a3e3fc.maca3.8.4.9.torch2.10.0",
+    "torch": "2.10.0+metax3.8.4.1",
+    "triton": "3.6.0+metax3.8.4.1",
+    "mcoplib": "0.4.13+gcdc10b7.maca3.8.2.6.torch2.10",
+    "transformers": "5.17.0"
+  },
+  "cycles": [
+    {
+      "scheduler_pid": 102635,
+      "same_greedy_tokens": true,
+      "prefix_cache_hits": [
+        0,
+        160,
+        160
+      ],
+      "fcfs": [
+        0,
+        1
+      ],
+      "short_prompt_first": [
+        1,
+        0
+      ],
+      "rollback": [
+        0,
+        1
+      ]
+    },
+    {
+      "scheduler_pid": 102635,
+      "same_greedy_tokens": true,
+      "prefix_cache_hits": [
+        0,
+        160,
+        160
+      ],
+      "fcfs": [
+        0,
+        1
+      ],
+      "short_prompt_first": [
+        1,
+        0
+      ],
+      "rollback": [
+        0,
+        1
+      ]
+    }
+  ]
+}
